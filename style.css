@@ -1,0 +1,88 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.top-header {
+  background-color: #ffffff;
+  border-bottom: 2px solid #005baa;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.flag-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+}
+
+.navbar {
+  background-color: #0066cc !important;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  padding: 10px 15px;
+}
+
+.navbar .nav-link:hover {
+  background-color: #004c99;
+  border-radius: 5px;
+}
+
+.news-section .underline {
+    width: 120px;
+    height: 3px;
+    background-color: #0d6efd;
+    border-radius: 2px;
+}
+
+.date-box {
+    min-width: 60px;
+    background-color: #fff;
+    border: 1px solid #0d6efd;
+    border-radius: 6px;
+    padding: 4px 0;
+}
+
+.news-list small {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.news-list p {
+    color: #000;
+}
+
+.news-section .btn-primary {
+    background-color: #0056b3;
+    border: none;
+}
+
+.news-section .btn-primary:hover {
+    background-color: #003d80;
+}
+
+.logo {
+  height: 70px;
+}
+
+.text-primary {
+  color: #004080 !important; /* xanh đậm hơn */
+}
+
+.vision-mission img,
+.majors img {
+  height: 140px;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.vision-mission img:hover,
+.majors img:hover {
+  transform: scale(1.1);
+}
